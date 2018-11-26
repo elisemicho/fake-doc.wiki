@@ -1,1 +1,1 @@
-This is a page that I want to share.
+This is a page that I want to share with an [absolute link](http://gitlab/elise.michon/fake-doc/wikis/new-true-2) and a [relative link](new-true-2).
