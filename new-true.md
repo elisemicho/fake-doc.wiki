@@ -1,1 +1,1 @@
-This is a new page I want to make public
+This is a new page I want to make public and to be able to change it
